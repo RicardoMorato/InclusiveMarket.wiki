@@ -1,1 +1,3 @@
-Welcome to the InclusiveMarket wiki!
+Originally, [Deh's Market](https://github.com/dehcastro/dehsmarket) was created to support TDD learning. The original application had its styles already done (even thought we changed them a bit) so we could focus on using TDD to implement its functionalities.
+
+However, we changed the concept a bit, and, instead of only practicing TDD, we wanted to create an entire application with [accessibility first](https://www.24a11y.com/2017/accessibility-first/) in mind. In order to show to other people that it is possible to develop a great product while still striving for accessibility.

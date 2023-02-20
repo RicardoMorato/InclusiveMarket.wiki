@@ -1,0 +1,1 @@
+This project was created in partnership with [@JuBrito](https://github.com/jubrito) in order to learn (and teach) more about accessibility, and about how to create awesome tech products with accessibility first in mind!
